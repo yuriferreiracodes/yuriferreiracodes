@@ -24,7 +24,7 @@ Today I apply that foundation to LLM systems: agents, RAG and voice pipelines th
 ### 💼 Experience
 
 - **US SaaS platform**: 50+ markets. GenAI assistant, Voice AI agent and RAG on AWS Bedrock.
-- **Brazilian healthtech**: medical appointment booking, 50K+ users. Backend APIs and async processing.
+- **Healthtech**: medical appointment booking, 50K+ users. Backend APIs and async processing.
 - **Retail management software**: migrated legacy POS and finance modules to the web.
 - **Digital agency**: websites, e-commerce platforms and admin dashboards for clients across Brazil.
 - **ERP software**: modules for inventory, finance and reporting.
