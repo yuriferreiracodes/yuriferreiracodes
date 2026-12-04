@@ -23,7 +23,6 @@ Today I apply that backend foundation to LLM systems: agents, retrieval and voic
 
 - Production AI agents: orchestration, RAG, tool calling over MCP and voice.
 - After the demo: tracing, evals, guardrails, P95 latency and cost per request.
-- 🌎 Open to remote AI Engineer roles.
 
 ### 🛠️ Projects
 
