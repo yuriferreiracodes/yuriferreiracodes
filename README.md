@@ -26,7 +26,7 @@ Today I apply that foundation to LLM systems: agents, RAG and voice pipelines th
 - **AI-powered property maintenance platform**: combining conversational AI, autonomous coordination and workflow automation across the United States.
 - **High-traffic advertising platform**: digital advertising and content, handling millions of requests at scale across Brazil.
 - **Latin American healthtech platform**: improving healthcare accessibility through digital booking, mobile technology and telemedicine.
-- **Retail and point-of-sale software**: modernizing legacy POS, finance and back-office systems into integrated web platforms connected to government tax systems.
+- **Retail POS and e-invoicing platform**: serving 6,500+ businesses, modernizing legacy POS, finance and back-office systems into web platforms connected to government tax systems.
 - **Digital development agency**: websites, e-commerce stores and admin dashboards for businesses across Brazil.
 - **Business management and tax software**: inventory, finance, reporting and tax modules, integrated with government systems.
 
