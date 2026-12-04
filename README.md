@@ -17,7 +17,7 @@
 
 ### 🧠 About me
 
-I'm a Senior AI Engineer with 10+ years in software, working with distributed teams in English, Spanish and Portuguese.
+I'm a Senior AI Engineer with 10+ years in software, most of it building backend systems. I work with distributed teams in English, Spanish and Portuguese.
 
 Today I apply that foundation to LLM systems: agents, RAG and voice pipelines that run under real traffic. I build and operate them, so I care most about what happens after the demo.
 
@@ -32,7 +32,7 @@ Today I apply that foundation to LLM systems: agents, RAG and voice pipelines th
 
 ### 🛠️ Projects
 
-- **[coffee-ai-rag](https://github.com/yuriferreiracodes/coffee-ai-rag)**: RAG chat that answers only from source PDFs, with page citations.
-- **[uruguay-ai-relocation-assistant](https://github.com/yuriferreiracodes/uruguay-ai-relocation-assistant)**: multilingual assistant for relocating to Uruguay, grounded in official government sources.
+- **[coffee-ai-rag](https://github.com/yuriferreiracodes/coffee-ai-rag)**: RAG chat that answers only from source PDFs, with page citations. FastAPI, LangChain, Qdrant, Next.js.
+- **[uruguay-ai-relocation-assistant](https://github.com/yuriferreiracodes/uruguay-ai-relocation-assistant)**: multilingual assistant for relocating to Uruguay, grounded in official government sources. FastAPI, React.
 
 <p align="center"><b>☕ Building agents that hold up in production.</b></p>
