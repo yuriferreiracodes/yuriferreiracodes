@@ -24,7 +24,7 @@ Today I apply that foundation to LLM systems: agents, RAG and voice pipelines th
 ### 💼 Experience
 
 - **AI-powered property maintenance platform**: combining conversational AI, autonomous coordination and workflow automation across the United States.
-- **High-traffic advertising platform**: digital advertising and content, handling millions of requests at scale across Brazil.
+- **UK-based high-traffic advertising platform**: digital advertising and content, handling millions of requests at scale across Brazil.
 - **Latin American healthtech platform**: improving healthcare accessibility through digital booking, mobile technology and telemedicine.
 - **Retail technology platform for point-of-sale and electronic invoicing**: serving 6,500+ businesses, modernizing legacy POS, finance and back-office systems into web platforms connected to government tax systems.
 - **Digital development agency**: websites, e-commerce stores and admin dashboards for businesses across Brazil.
