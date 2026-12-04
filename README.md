@@ -17,7 +17,7 @@
 
 ### 🧠 About me
 
-I'm a Senior AI Engineer with 10+ years in software, most of it building backend systems. I work with distributed teams in English, Spanish and Portuguese.
+I'm a Senior AI Engineer with 10+ years of full stack experience, focused on backend and distributed cloud systems. I've worked with teams across the United States, the United Kingdom and Latin America, in English, Spanish and Portuguese.
 
 Today I apply that foundation to LLM systems: agents, RAG and voice pipelines that run under real traffic. I build and operate them, so I care most about what happens after the demo.
 
