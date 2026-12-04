@@ -30,8 +30,4 @@ Today I apply that foundation to LLM systems: agents, RAG and voice pipelines th
 - **Digital development agency**: websites, e-commerce stores and admin dashboards for businesses across Brazil.
 - **Business management and tax software**: inventory, finance, reporting and tax modules, integrated with government systems.
 
-### 🛠️ Projects
-
-You can see my projects below.
-
 <p align="center"><b>☕ Building agents that hold up in production.</b></p>
