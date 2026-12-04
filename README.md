@@ -17,7 +17,7 @@
 
 ### 🧠 About me
 
-I'm a Senior AI Engineer with 10+ years in software, mostly backend for healthtech, e-commerce, ERP and SaaS. I work with distributed teams in English, Spanish and Portuguese.
+I'm a Senior AI Engineer with 10+ years in software, working with distributed teams in English, Spanish and Portuguese.
 
 Today I apply that foundation to LLM systems: agents, RAG and voice pipelines that run under real traffic. I build and operate them, so I care most about what happens after the demo.
 
@@ -26,13 +26,13 @@ Today I apply that foundation to LLM systems: agents, RAG and voice pipelines th
 - **AI-powered property maintenance platform**: combining conversational AI, autonomous coordination and workflow automation across the United States.
 - **High-traffic advertising platform**: digital advertising and content, handling millions of requests at scale across Brazil.
 - **Latin American healthtech platform**: improving healthcare accessibility through digital booking, mobile technology and telemedicine.
-- **Retail management software**: migrated legacy POS and finance modules to the web.
-- **Digital agency**: websites, e-commerce platforms and admin dashboards for clients across Brazil.
-- **ERP software**: modules for inventory, finance and reporting.
+- **Retail and point-of-sale software**: modernizing legacy POS, finance and back-office systems into integrated web platforms.
+- **Web development agency**: websites, e-commerce stores and admin dashboards for businesses across Brazil.
+- **Business management (ERP) software**: inventory, finance and reporting modules.
 
 ### 🛠️ Projects
 
-- **[coffee-ai-rag](https://github.com/yuriferreiracodes/coffee-ai-rag)**: RAG chat that answers only from source PDFs, with page citations. FastAPI, LangChain, Qdrant, Next.js.
-- **[uruguay-ai-relocation-assistant](https://github.com/yuriferreiracodes/uruguay-ai-relocation-assistant)**: multilingual assistant for relocating to Uruguay, grounded in official government sources. FastAPI, React.
+- **[coffee-ai-rag](https://github.com/yuriferreiracodes/coffee-ai-rag)**: RAG chat that answers only from source PDFs, with page citations.
+- **[uruguay-ai-relocation-assistant](https://github.com/yuriferreiracodes/uruguay-ai-relocation-assistant)**: multilingual assistant for relocating to Uruguay, grounded in official government sources.
 
 <p align="center"><b>☕ Building agents that hold up in production.</b></p>
