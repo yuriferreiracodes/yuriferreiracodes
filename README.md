@@ -17,17 +17,21 @@
 
 ### 🧠 About me
 
-I'm a Senior AI Engineer with more than 10 years of software engineering behind me, most of it in backend systems for healthtech, fintech, e-commerce, ad-tech and SaaS. I've worked on distributed teams across the United States, the United Kingdom and Brazil, in English, Spanish and Portuguese.
+I'm a Senior AI Engineer with 10+ years in software, mostly backend for healthtech, e-commerce, ERP and SaaS. I work with distributed teams in English, Spanish and Portuguese.
 
-Today I apply that backend foundation to LLM systems: agents, retrieval and voice pipelines that have to run reliably under real traffic. I build them, ship them and operate them, which is why most of my attention goes to what happens after the demo.
+Today I apply that foundation to LLM systems: agents, RAG and voice pipelines that run under real traffic. I build and operate them, so I care most about what happens after the demo.
 
-- Production AI agents: orchestration, RAG, tool calling over MCP and voice.
-- After the demo: tracing, evals, guardrails, P95 latency and cost per request.
+### 💼 Experience
+
+- **Lula** (current): US SaaS platform in 50+ markets. GenAI assistant, Voice AI agent and RAG on AWS Bedrock.
+- **Fácil Consulta**: Brazilian healthtech for booking medical appointments, 50K+ users. Backend APIs and async processing.
+- **GloboSolution**: retail management software. Migrated legacy POS and finance modules to the web.
+- **Comparte**: digital agency. Websites, e-commerce platforms and admin dashboards for clients across Brazil.
+- **APH ERP**: business management software. ERP modules for inventory, finance and reporting.
 
 ### 🛠️ Projects
 
-- **[long-term-memory-agent](https://github.com/yuriferreiracodes/long-term-memory-agent)**: an agent that remembers customers across conversations. LangGraph.
 - **[coffee-ai-rag](https://github.com/yuriferreiracodes/coffee-ai-rag)**: RAG chat that answers only from source PDFs, with page citations. FastAPI, LangChain, Qdrant, Next.js.
-- **[voice-ai-computer-support](https://github.com/yuriferreiracodes/voice-ai-computer-support)**: voice assistant that walks you through fixing Windows problems step by step.
+- **[uruguay-ai-relocation-assistant](https://github.com/yuriferreiracodes/uruguay-ai-relocation-assistant)**: multilingual assistant for relocating to Uruguay, grounded in official government sources. FastAPI, React.
 
-<p align="center"><em>Building agents that hold up in production.</em></p>
+<p align="center"><b>☕ Building agents that hold up in production.</b></p>
