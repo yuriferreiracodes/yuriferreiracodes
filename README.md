@@ -3,8 +3,9 @@
 <p align="center"><em>Senior AI Engineer · 10+ years in software · Remote</em></p>
 
 <p align="center">
-  <code>Python</code> • <code>FastAPI</code> • <code>LangGraph</code> • <code>AWS Bedrock</code> • <code>OpenAI</code><br>
-  <code>RAG</code> • <code>MCP</code> • <code>Twilio</code> • <code>Datadog</code> • <code>PHP / Laravel</code>
+  <code>Python</code> • <code>FastAPI</code> • <code>LangGraph</code> • <code>OpenAI</code> • <code>RAG</code> • <code>MCP</code><br>
+  <code>AWS</code> • <code>AWS Bedrock</code> • <code>Twilio</code> • <code>Datadog</code><br>
+  <code>TypeScript</code> • <code>React</code> • <code>PHP / Laravel</code>
 </p>
 
 <p align="center">
@@ -16,10 +17,13 @@
 
 ### 🧠 About me
 
-- 10+ years building backend systems for healthtech, fintech, e-commerce, ad-tech and SaaS, with teams in the US, UK and Brazil.
-- Now building production AI agents: orchestration, RAG, tool calling over MCP and voice.
-- Focused on what comes after the demo: tracing, evals, guardrails, P95 latency and cost per request.
-- 🌎 Open to remote AI Engineer roles. I work in English, Spanish and Portuguese.
+I'm a Senior AI Engineer with more than 10 years of software engineering behind me, most of it in backend systems for healthtech, fintech, e-commerce, ad-tech and SaaS. I've worked on distributed teams across the United States, the United Kingdom and Brazil, in English, Spanish and Portuguese.
+
+Today I apply that backend foundation to LLM systems: agents, retrieval and voice pipelines that have to run reliably under real traffic. I build them, ship them and operate them, which is why most of my attention goes to what happens after the demo.
+
+- Production AI agents: orchestration, RAG, tool calling over MCP and voice.
+- After the demo: tracing, evals, guardrails, P95 latency and cost per request.
+- 🌎 Open to remote AI Engineer roles.
 
 ### 🛠️ Projects
 
