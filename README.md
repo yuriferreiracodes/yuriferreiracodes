@@ -23,7 +23,7 @@ Today I apply that foundation to LLM systems: agents, RAG and voice pipelines th
 
 ### 💼 Experience
 
-- **AI-powered property maintenance platform**: combining conversational AI, autonomous coordination and workflow automation across the US.
+- **AI-powered property maintenance platform**: combining conversational AI, autonomous coordination and workflow automation across the United States.
 - **Healthtech**: medical appointment booking, 50K+ users. Backend APIs and async processing.
 - **Retail management software**: migrated legacy POS and finance modules to the web.
 - **Digital agency**: websites, e-commerce platforms and admin dashboards for clients across Brazil.
