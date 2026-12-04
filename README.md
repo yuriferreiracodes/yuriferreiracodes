@@ -4,7 +4,7 @@
 
 <p align="center">
   <code>Python</code> • <code>FastAPI</code> • <code>LangGraph</code> • <code>OpenAI</code> • <code>RAG</code> • <code>MCP</code><br>
-  <code>AWS</code> • <code>AWS Bedrock</code> • <code>Twilio</code> • <code>Datadog</code><br>
+  <code>AWS</code> • <code>AWS Bedrock</code> • <code>Twilio</code> • <code>Datadog</code> • <code>Distributed Systems</code><br>
   <code>TypeScript</code> • <code>React</code> • <code>PHP</code> • <code>Laravel</code> • <code>Symfony</code>
 </p>
 
